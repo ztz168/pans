@@ -1,0 +1,36 @@
+# CMake build directories and generated files
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/Makefile
+/build.ninja
+/rules.ninja
+/compile_commands.json
+/Testing/
+install_manifest.txt
+
+# Compiled artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+*.exe
+
+# Coverage output
+*.gcda
+*.gcno
+*.gcov
+
+# Editor and OS files
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

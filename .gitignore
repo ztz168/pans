@@ -34,3 +34,5 @@ install_manifest.txt
 *.swo
 .DS_Store
 Thumbs.db
+
+.vscode/
